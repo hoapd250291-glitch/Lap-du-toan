@@ -1,0 +1,25 @@
+{
+  "name": "du-toan-bdtx",
+  "productName": "Du Toan BDTX",
+  "version": "1.0.0",
+  "description": "Tra cuu dinh muc & lap du toan BDTX (TT38, DA NANG)",
+  "main": "main.js",
+  "author": "BDTX",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "vn.bdtx.dutoan",
+    "productName": "Du Toan BDTX",
+    "files": ["main.js", "index.html"],
+    "icon": "build/icon.png",
+    "win": { "target": ["portable", "nsis"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true },
+    "portable": { "artifactName": "DuToanBDTX-portable.exe" }
+  }
+}
